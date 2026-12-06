@@ -368,6 +368,17 @@ h2 {
   font-weight: 600;
 }
 
+.broadcast-thumb {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  margin: 12px 0 10px;
+}
+
 .broadcast-box {
   margin: 10px 0;
   padding: 12px;
@@ -375,8 +386,16 @@ h2 {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 10px;
   white-space: pre-wrap;
+  word-break: break-word;
   font-size: 0.84rem;
   color: #e6dfd0;
+}
+
+.broadcast-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
 }
 
 .hub-footer {

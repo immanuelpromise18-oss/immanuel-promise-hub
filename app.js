@@ -106,7 +106,7 @@ function renderVideos(vidData) {
     )
     .join("");
 
-  const hubUrl = window.location.href.split("#")[0];
+  const hubUrl = `${window.location.origin}${window.location.pathname}`;
   const broadcastMsg = [
     `🔥 NEW VIDEO OUT NOW — ${newest.title}`,
     ``,
@@ -119,6 +119,48 @@ function renderVideos(vidData) {
 
   const previewBox = document.getElementById("broadcast-preview");
   previewBox.textContent = broadcastMsg;
+
+  const shareBtn = document.getElementById("share-broadcast-btn");
+  if (shareBtn) {
+    shareBtn.addEventListener("click", async () => {
+      const originalText = shareBtn.textContent;
+      try {
+        const res = await fetch("assets/og-preview.jpg");
+        const blob = await res.blob();
+        const file = new File([blob], "immanuel-promise-hub.jpg", { type: "image/jpeg" });
+
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({
+            title: newest.title,
+            text: broadcastMsg,
+            files: [file],
+          });
+          return;
+        }
+        if (navigator.share) {
+          await navigator.share({
+            title: newest.title,
+            text: broadcastMsg,
+            url: hubUrl,
+          });
+          return;
+        }
+        // Desktop fallback: download image + copy caption
+        document.getElementById("download-broadcast-img").click();
+        await navigator.clipboard.writeText(broadcastMsg);
+        shareBtn.textContent = "Image Downloaded & Caption Copied!";
+        setTimeout(() => {
+          shareBtn.textContent = originalText;
+        }, 3000);
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        shareBtn.textContent = "Use Download Image + Copy Caption";
+        setTimeout(() => {
+          shareBtn.textContent = originalText;
+        }, 2500);
+      }
+    });
+  }
 
   document.getElementById("copy-broadcast-btn").addEventListener("click", async () => {
     const btn = document.getElementById("copy-broadcast-btn");
@@ -135,7 +177,7 @@ function renderVideos(vidData) {
       btn.textContent = "Copied! Paste into WhatsApp / Facebook";
     }
     setTimeout(() => {
-      btn.textContent = "Copy Broadcast Message";
+      btn.textContent = "Copy Caption";
     }, 2500);
   });
 }

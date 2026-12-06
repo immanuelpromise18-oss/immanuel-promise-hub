@@ -133,12 +133,17 @@
       </form>
       <p id="signup-feedback" class="signup-feedback hidden" role="status"></p>
 
-      <!-- Creator Quick-Share Helper (1-tap copy for WhatsApp Status / Facebook) -->
+      <!-- Creator Quick-Share Helper (1-tap image + caption for WhatsApp / Facebook) -->
       <details class="creator-drawer">
-        <summary>Creator Quick-Share Broadcast Copy</summary>
-        <p class="muted small">Tap below to copy a ready-made announcement of your newest video for your WhatsApp Channel, Status, or Facebook Page:</p>
+        <summary>Creator Quick-Share Broadcast Copy &amp; Image</summary>
+        <p class="muted small">Share the poster image together with your ready-made caption to WhatsApp, WhatsApp Status, or Facebook:</p>
+        <img id="broadcast-thumb" src="assets/og-preview.jpg" alt="Shareable broadcast poster" class="broadcast-thumb" loading="lazy" />
         <pre id="broadcast-preview" class="broadcast-box">Loading latest video announcement...</pre>
-        <button type="button" id="copy-broadcast-btn" class="btn btn-dark btn-sm">Copy Broadcast Message</button>
+        <div class="broadcast-actions">
+          <button type="button" id="share-broadcast-btn" class="btn btn-gold btn-sm">Share Image + Caption</button>
+          <a id="download-broadcast-img" href="assets/og-preview.jpg" download="immanuel-promise-hub.jpg" class="btn btn-dark btn-sm">Download Image</a>
+          <button type="button" id="copy-broadcast-btn" class="btn btn-dark btn-sm">Copy Caption</button>
+        </div>
       </details>
     </section>
     </div>
