@@ -10,13 +10,13 @@ A mobile-first **Creator & Ministry Link-in-Bio Hub** (hosted free 24/7 on **Git
 1. Create a new **Public** repository on GitHub named `immanuel-promise-hub`.
 2. Push this repository to `main`:
    ```bash
-   git remote add origin https://github.com/<your-username>/immanuel-promise-hub.git
+   git remote add origin https://github.com/immanuelpromise18-oss/immanuel-promise-hub.git
    git push -u origin main
    ```
 3. On GitHub, go to **Settings → Pages → Build and deployment**:
    - **Source:** `Deploy from a branch`
    - **Branch:** `main` / `/ (root)` → click **Save**.
-   - Your live 24/7 site will appear at `https://<your-username>.github.io/immanuel-promise-hub/`!
+   - Your live 24/7 site will appear at `https://immanuelpromise18-oss.github.io/immanuel-promise-hub/`!
 4. Paste that link into your **TikTok bio**, **YouTube description**, and **Facebook bio**.
 
 ---

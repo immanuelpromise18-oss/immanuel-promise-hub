@@ -121,9 +121,19 @@ function renderVideos(vidData) {
   previewBox.textContent = broadcastMsg;
 
   document.getElementById("copy-broadcast-btn").addEventListener("click", async () => {
-    await navigator.clipboard.writeText(broadcastMsg);
     const btn = document.getElementById("copy-broadcast-btn");
-    btn.textContent = "Copied! Paste into WhatsApp / Facebook";
+    try {
+      await navigator.clipboard.writeText(broadcastMsg);
+      btn.textContent = "Copied! Paste into WhatsApp / Facebook";
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = broadcastMsg;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      btn.textContent = "Copied! Paste into WhatsApp / Facebook";
+    }
     setTimeout(() => {
       btn.textContent = "Copy Broadcast Message";
     }, 2500);
