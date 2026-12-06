@@ -1,13 +1,22 @@
 {
   "channelId": "UCvVdqz_EBmK-BVqBinXPGXg",
   "channelTitle": "IMMANUEL Promise",
-  "lastSyncedAt": "2026-12-06T13:25:02Z",
+  "lastSyncedAt": "2026-12-06T21:26:15Z",
   "notifiedVideoIds": [
     "AmTxRMimy0Q",
     "AGyj6R_dRkA",
-    "BHC00-E84Wc"
+    "BHC00-E84Wc",
+    "ka_VD9EAE0k"
   ],
   "videos": [
+    {
+      "id": "ka_VD9EAE0k",
+      "title": "THE SHEPHERD'S FIGHT: How Young David Rescued His Sheep from the Lion & Bear (1 Samuel 17)",
+      "url": "https://www.youtube.com/watch?v=ka_VD9EAE0k",
+      "thumbnail": "https://i4.ytimg.com/vi/ka_VD9EAE0k/hqdefault.jpg",
+      "publishedAt": "2026-12-06T16:00:51+00:00",
+      "summary": "Before Goliath. Before the throne. Before anyone ever knew David's name... there was a lonely field in Bethlehem where a young shepherd refused to abandon a single lamb to the lion and the bear."
+    },
     {
       "id": "AmTxRMimy0Q",
       "title": "21 Days of War in Heaven: Daniel & The Prince of Persia (Daniel 10)",
