@@ -32,8 +32,8 @@ body {
   top: -180px;
   left: 50%;
   transform: translateX(-50%);
-  width: 720px;
-  height: 440px;
+  width: min(1100px, 100vw);
+  height: 480px;
   background: radial-gradient(circle, rgba(245, 196, 81, 0.16) 0%, rgba(9, 11, 16, 0) 70%);
   pointer-events: none;
   z-index: 0;
@@ -42,12 +42,21 @@ body {
 .hub-shell {
   position: relative;
   z-index: 1;
-  max-width: 680px;
+  width: 100%;
+  max-width: 860px;
   margin: 0 auto;
   padding: 20px 16px 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.hub-content {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  min-width: 0;
 }
 
 .hero-card,
@@ -136,14 +145,14 @@ body {
 
 h1 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 2rem;
+  font-size: clamp(1.65rem, 3.2vw, 2.2rem);
   margin: 4px 0 6px;
   letter-spacing: -0.01em;
 }
 
 h2 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.35rem;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
   margin-bottom: 6px;
 }
 
@@ -283,7 +292,7 @@ h2 {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
   gap: 14px;
 }
 
@@ -382,10 +391,84 @@ h2 {
 }
 
 @media (max-width: 600px) {
+  .hub-shell {
+    padding: 14px 12px 44px;
+    gap: 16px;
+  }
+  .hub-content {
+    gap: 16px;
+  }
+  .hero-profile {
+    padding: 0 16px 22px;
+  }
+  .section-card {
+    padding: 18px 16px;
+  }
+  .section-header.split {
+    flex-wrap: wrap;
+  }
   .single-layout {
     grid-template-columns: 1fr;
   }
   .signup-form {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Tablets & Landscape Phones */
+@media (min-width: 601px) and (max-width: 1023px) {
+  .hub-shell {
+    padding: 28px 24px 64px;
+    gap: 24px;
+  }
+  .hero-banner {
+    height: 225px;
+  }
+  .channel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .single-layout {
+    grid-template-columns: 220px 1fr;
+    gap: 22px;
+  }
+}
+
+/* Laptops & Desktops: 2-Column Sticky Creator Hub */
+@media (min-width: 1024px) {
+  .hub-shell {
+    max-width: 1200px;
+    padding: 36px 28px 72px;
+    grid-template-columns: 370px minmax(0, 1fr);
+    gap: 28px;
+  }
+  .hero-card {
+    position: sticky;
+    top: 28px;
+  }
+  .hero-banner {
+    height: 200px;
+  }
+  .hub-content {
+    gap: 24px;
+  }
+  .section-card {
+    padding: 28px;
+  }
+  .single-layout {
+    grid-template-columns: 260px 1fr;
+    gap: 24px;
+  }
+  .hub-footer {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+  }
+}
+
+/* Widescreen Desktops */
+@media (min-width: 1400px) {
+  .hub-shell {
+    max-width: 1320px;
+    grid-template-columns: 400px minmax(0, 1fr);
+    gap: 32px;
   }
 }
