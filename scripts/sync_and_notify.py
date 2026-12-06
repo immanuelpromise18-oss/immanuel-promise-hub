@@ -229,12 +229,20 @@ def main() -> int:
 
         notified_ids.append(video["id"])
 
-    # Keep notified list bounded to latest 200 IDs
+    # Only write & trigger a git commit when the video list or notified IDs actually changed
+    prev_videos = state.get("videos", [])
+    prev_notified = state.get("notifiedVideoIds", [])
+    trimmed_notified = notified_ids[-200:]
+
+    if videos == prev_videos and trimmed_notified == prev_notified:
+        print(f"[OK] Up to date ({len(videos)} videos, no changes).")
+        return 0
+
     updated_state = {
         "channelId": channel_id,
         "channelTitle": channel_title or "IMMANUEL Promise",
         "lastSyncedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "notifiedVideoIds": notified_ids[-200:],
+        "notifiedVideoIds": trimmed_notified,
         "videos": videos,
     }
     save_json(VIDEOS_PATH, updated_state)

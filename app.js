@@ -81,6 +81,7 @@ function renderVideos(vidData) {
     <iframe
       src="https://www.youtube.com/embed/${encodeURIComponent(newest.id)}"
       title="${escapeHtml(newest.title)}"
+      referrerpolicy="strict-origin-when-cross-origin"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       allowfullscreen
       loading="lazy"
