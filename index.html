@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Immanuel Promise — Worship, Bible Mysteries &amp; Official Community</title>
+  <meta name="description" content="Official Ministry &amp; Music Hub of Immanuel Promise (Immanuel Mawuli Dablah). Watch the latest Bible mysteries, listen to Kronkron Ne Wo Oo, and join our official WhatsApp &amp; Telegram community." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <main class="hub-shell">
+    <!-- Hero Profile Card -->
+    <header class="hero-card">
+      <div class="hero-banner">
+        <img src="assets/hero.jpg" alt="Immanuel Promise singing in sunlit chapel" class="hero-banner-img" />
+        <div class="hero-banner-overlay"></div>
+      </div>
+
+      <div class="hero-profile">
+        <div class="avatar-ring">
+          <img src="assets/portrait.jpg" alt="Immanuel Promise portrait" class="avatar-img" />
+          <span class="live-dot" title="24/7 Auto-Synced Hub"></span>
+        </div>
+        <p class="eyebrow">OFFICIAL MINISTRY &amp; MUSIC HUB</p>
+        <h1 id="creator-name">Immanuel Promise</h1>
+        <p class="tagline" id="creator-tagline">
+          Minister of the Gospel · Bible Mysteries, Prophecies &amp; Twi Worship
+        </p>
+
+        <!-- Primary Social & Opt-In Broadcast Channels -->
+        <div class="channel-grid" id="channel-buttons">
+          <a id="btn-youtube" href="https://www.youtube.com/channel/UCvVdqz_EBmK-BVqBinXPGXg?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-gold">
+            <span class="btn-icon">▶</span>
+            <span>Subscribe on YouTube</span>
+          </a>
+          <a id="btn-tiktok" href="https://www.tiktok.com/@immanuelpromiseda" target="_blank" rel="noopener" class="btn btn-dark">
+            <span class="btn-icon">♪</span>
+            <span>Follow on TikTok (@immanuelpromiseda)</span>
+          </a>
+          <a id="btn-whatsapp" href="#join-updates" class="btn btn-whatsapp">
+            <span class="btn-icon">💬</span>
+            <span id="label-whatsapp">Join Official WhatsApp Channel</span>
+          </a>
+          <a id="btn-telegram" href="#join-updates" class="btn btn-telegram">
+            <span class="btn-icon">✈</span>
+            <span id="label-telegram">Join Instant Telegram Alerts</span>
+          </a>
+          <a id="btn-facebook" href="#join-updates" class="btn btn-dark hidden">
+            <span class="btn-icon">f</span>
+            <span>Follow on Facebook</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Featured Worship Single -->
+    <section class="section-card featured-single">
+      <div class="section-header">
+        <span class="badge-pill">FEATURED WORSHIP SINGLE</span>
+      </div>
+      <div class="single-layout">
+        <img id="single-cover" src="assets/kronkron_cover.jpg" alt="Kronkron Ne Wo Oo cover" class="single-cover" />
+        <div class="single-info">
+          <h2 id="single-title">Kronkron Ne Wo Oo (Holy Are You, Lord)</h2>
+          <p id="single-subtitle" class="muted">Twi Gospel Worship · Inspired by Revelation 4:8</p>
+          <blockquote class="lyric-quote">
+            “Aben no bɔ mu a, abɔfoɔ kotow Wo oo… Wɔn asɛm ne sɛ: Kronkron ne Wo oo!”
+          </blockquote>
+          <div class="single-actions">
+            <a id="single-tiktok" href="https://www.tiktok.com/@immanuelpromiseda/video/7716048581664181556" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+              Watch &amp; Use Sound on TikTok
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto-Synced YouTube Releases -->
+    <section class="section-card">
+      <div class="section-header split">
+        <div>
+          <span class="badge-pill">AUTO-SYNCED FROM YOUTUBE</span>
+          <h2>Latest Videos &amp; Prophecies</h2>
+        </div>
+        <span id="sync-timestamp" class="sync-badge">Synced Live</span>
+      </div>
+
+      <!-- Featured #1 Newest YouTube Embed -->
+      <div id="latest-video-spotlight" class="video-spotlight"></div>
+
+      <!-- Recent Video Grid -->
+      <div id="video-grid" class="video-grid"></div>
+    </section>
+
+    <!-- Opt-In VIP Alert Signup -->
+    <section id="join-updates" class="section-card signup-card">
+      <span class="badge-pill">NEVER MISS A RELEASE</span>
+      <h2>Get Notified Every Time I Drop a New Video</h2>
+      <p class="muted">
+        Join our VIP Worship &amp; Bible Mystery list. Whenever a new song or teaching goes live, you receive the direct link automatically—zero spam.
+      </p>
+
+      <form id="vip-signup-form" class="signup-form">
+        <input type="text" name="name" placeholder="Your first name" required aria-label="Your first name" />
+        <input type="email" name="email" placeholder="Your email address" required aria-label="Your email address" />
+        <button type="submit" class="btn btn-gold">Join VIP Alert List</button>
+      </form>
+      <p id="signup-feedback" class="signup-feedback hidden" role="status"></p>
+
+      <!-- Creator Quick-Share Helper (1-tap copy for WhatsApp Status / Facebook) -->
+      <details class="creator-drawer">
+        <summary>Creator Quick-Share Broadcast Copy</summary>
+        <p class="muted small">Tap below to copy a ready-made announcement of your newest video for your WhatsApp Channel, Status, or Facebook Page:</p>
+        <pre id="broadcast-preview" class="broadcast-box">Loading latest video announcement...</pre>
+        <button type="button" id="copy-broadcast-btn" class="btn btn-dark btn-sm">Copy Broadcast Message</button>
+      </details>
+    </section>
+
+    <footer class="hub-footer">
+      <p>&copy; <span id="year"></span> Immanuel Promise (Immanuel Mawuli Dablah) · Powered by Official YouTube RSS &amp; GitHub Pages</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
