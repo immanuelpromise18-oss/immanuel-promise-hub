@@ -1,18 +1,36 @@
 {
   "channelId": "UCvVdqz_EBmK-BVqBinXPGXg",
   "channelTitle": "IMMANUEL Promise",
-  "lastSyncedAt": "2026-12-06T06:30:30Z",
+  "lastSyncedAt": "2026-12-06T13:25:02Z",
   "notifiedVideoIds": [
-    "AmTxRMimy0Q"
+    "AmTxRMimy0Q",
+    "AGyj6R_dRkA",
+    "BHC00-E84Wc"
   ],
   "videos": [
     {
       "id": "AmTxRMimy0Q",
       "title": "21 Days of War in Heaven: Daniel & The Prince of Persia (Daniel 10)",
       "url": "https://www.youtube.com/watch?v=AmTxRMimy0Q",
-      "thumbnail": "https://i.ytimg.com/vi/AmTxRMimy0Q/hqdefault.jpg",
-      "publishedAt": "2026-12-04T17:48:00+00:00",
-      "summary": "In Daniel chapter 10, the prophet Daniel fasted and prayed for 21 days while a spiritual war raged against the Prince of Persia until Archangel Michael broke through."
+      "thumbnail": "https://i2.ytimg.com/vi/AmTxRMimy0Q/hqdefault.jpg",
+      "publishedAt": "2026-12-04T17:47:24+00:00",
+      "summary": "Have you ever prayed for days—even weeks—and felt like heaven went completely silent?"
+    },
+    {
+      "id": "BHC00-E84Wc",
+      "title": "The Crimson Worm: The Most Mind-Blowing Prophecy in the Bible",
+      "url": "https://www.youtube.com/watch?v=BHC00-E84Wc",
+      "thumbnail": "https://i3.ytimg.com/vi/BHC00-E84Wc/hqdefault.jpg",
+      "publishedAt": "2026-12-03T16:41:11+00:00",
+      "summary": "In Psalm 22:6, King David wrote: \"I am a worm and not a man.\" Most people read right past it—until you learn what the Hebrew word \"Tola\" (the Crimson Worm) actually means."
+    },
+    {
+      "id": "AGyj6R_dRkA",
+      "title": "Kronkron ne wo oo, Revelation 4:8",
+      "url": "https://www.youtube.com/watch?v=AGyj6R_dRkA",
+      "thumbnail": "https://i2.ytimg.com/vi/AGyj6R_dRkA/hqdefault.jpg",
+      "publishedAt": "2026-06-29T17:48:32+00:00",
+      "summary": "Revelation 4:8"
     }
   ]
 }
