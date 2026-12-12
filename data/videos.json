@@ -1,14 +1,23 @@
 {
   "channelId": "UCvVdqz_EBmK-BVqBinXPGXg",
   "channelTitle": "IMMANUEL Promise",
-  "lastSyncedAt": "2026-12-07T12:46:40Z",
+  "lastSyncedAt": "2026-12-12T03:04:12Z",
   "notifiedVideoIds": [
     "AmTxRMimy0Q",
     "AGyj6R_dRkA",
     "BHC00-E84Wc",
-    "ka_VD9EAE0k"
+    "ka_VD9EAE0k",
+    "qyuIMSVNv2g"
   ],
   "videos": [
+    {
+      "id": "qyuIMSVNv2g",
+      "title": "THE FOURTH MAN IN THE FIRE: Shadrach, Meshach & Abednego (Daniel 3) — Never Give Up On Christ!",
+      "url": "https://www.youtube.com/watch?v=qyuIMSVNv2g",
+      "thumbnail": "https://i2.ytimg.com/vi/qyuIMSVNv2g/hqdefault.jpg",
+      "publishedAt": "2026-12-11T18:00:32+00:00",
+      "summary": "What would you do if standing for Christ could cost you everything?"
+    },
     {
       "id": "ka_VD9EAE0k",
       "title": "THE SHEPHERD'S FIGHT: How Young David Rescued His Sheep from the Lion & Bear (1 Samuel 17)",
