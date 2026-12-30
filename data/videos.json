@@ -1,7 +1,7 @@
 {
   "channelId": "UCvVdqz_EBmK-BVqBinXPGXg",
   "channelTitle": "IMMANUEL Promise",
-  "lastSyncedAt": "2026-12-28T19:49:26Z",
+  "lastSyncedAt": "2026-12-30T21:13:19Z",
   "notifiedVideoIds": [
     "AmTxRMimy0Q",
     "AGyj6R_dRkA",
@@ -12,9 +12,27 @@
     "IWVOSwzwT_M",
     "X0K-mh-6yi0",
     "oz1R3NyRmQQ",
-    "vk2FrGhlRwA"
+    "vk2FrGhlRwA",
+    "KF5nL1-OtNw",
+    "tJ_dQdGPon4"
   ],
   "videos": [
+    {
+      "id": "tJ_dQdGPon4",
+      "title": "Keep Your Faith Strong! What Is Real Faith According to the Bible? | Pastor Immanuel Promise",
+      "url": "https://www.youtube.com/watch?v=tJ_dQdGPon4",
+      "thumbnail": "https://i1.ytimg.com/vi/tJ_dQdGPon4/hqdefault.jpg",
+      "publishedAt": "2026-12-30T15:53:11+00:00",
+      "summary": "What is REAL faith according to the Bible? 📖🔥"
+    },
+    {
+      "id": "KF5nL1-OtNw",
+      "title": "Keep Your Faith Strong! What Is Real Faith? (Hebrews 11:1 & Romans 10:17) #Shorts",
+      "url": "https://www.youtube.com/shorts/KF5nL1-OtNw",
+      "thumbnail": "https://i4.ytimg.com/vi/KF5nL1-OtNw/hqdefault.jpg",
+      "publishedAt": "2026-12-30T15:49:40+00:00",
+      "summary": "What is REAL faith according to the Bible? 📖🔥"
+    },
     {
       "id": "vk2FrGhlRwA",
       "title": "How Rome Changed God's Bible Calendar! #Shorts",
@@ -62,22 +80,6 @@
       "thumbnail": "https://i2.ytimg.com/vi/qyuIMSVNv2g/hqdefault.jpg",
       "publishedAt": "2026-12-11T18:00:32+00:00",
       "summary": "What would you do if standing for Christ could cost you everything?"
-    },
-    {
-      "id": "ka_VD9EAE0k",
-      "title": "THE SHEPHERD'S FIGHT: How Young David Rescued His Sheep from the Lion & Bear (1 Samuel 17)",
-      "url": "https://www.youtube.com/watch?v=ka_VD9EAE0k",
-      "thumbnail": "https://i4.ytimg.com/vi/ka_VD9EAE0k/hqdefault.jpg",
-      "publishedAt": "2026-12-07T06:00:07+00:00",
-      "summary": "Before Goliath. Before the throne. Before anyone ever knew David's name... there was a lonely field in Bethlehem where a young shepherd refused to abandon a single lamb to the lion and the bear."
-    },
-    {
-      "id": "AmTxRMimy0Q",
-      "title": "21 Days of War in Heaven: Daniel & The Prince of Persia (Daniel 10)",
-      "url": "https://www.youtube.com/watch?v=AmTxRMimy0Q",
-      "thumbnail": "https://i2.ytimg.com/vi/AmTxRMimy0Q/hqdefault.jpg",
-      "publishedAt": "2026-12-04T17:47:24+00:00",
-      "summary": "Have you ever prayed for days—even weeks—and felt like heaven went completely silent?"
     }
   ]
 }
